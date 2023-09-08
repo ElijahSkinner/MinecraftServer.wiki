@@ -23,3 +23,17 @@ Delete the `nogui` if you want to run it with a gui. Some have reported much bet
 **Minecraft options**
 
 Options for the server JAR go after the -jar minecraft_server.jar part. Run with `--help` to see all available arguments that can be passed to the server.
+
+**Port Forwarding:**
+
+For Linux: 
+
+`nc unix.system.ip.here 25565 `
+
+For Windows and MacOS Firewall Managment:
+https://www.hostinger.com/tutorials/how-to-port-forward-a-minecraft-server
+
+You also have to set up port forwarding on your router settings. Instructions vary by router. While you are setting that up, you should also set up a static IP address so that people can join your server easily without having to reset it every time.
+
+At this point you should have a fully functioning server.
+
